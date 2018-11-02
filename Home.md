@@ -6,4 +6,4 @@
 ### Welcome to the ArtPlayer wiki!
 
 ### 目录
-- [快速开始](https://github.com/square/leakcanary/wiki/FAQ#why-should-i-use-leakcanary)
+- [快速开始](https://github.com/maiwenchang/ArtPlayer/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
