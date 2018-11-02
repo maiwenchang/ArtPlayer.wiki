@@ -4,3 +4,6 @@
 </p>
 
 ### Welcome to the ArtPlayer wiki!
+
+### 目录
+- 快速开始[]
